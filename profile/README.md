@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/Appibly-Limited/.github/main/assets/brand/appibly/social/appibly-github-social-1280.png" alt="Appibly — Anything is possible." width="100%">
 
-### Anything is possible.
-
 **Independent UK Digital Product Studio**
 
 Building innovative applications, intelligent automations and meaningful digital experiences.
