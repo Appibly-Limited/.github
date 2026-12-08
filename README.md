@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="../assets/appibly-logo.png" alt="Appibly" width="320">
+<img src="assets/brand/appibly/logos/appibly-navy-background-1200.png" alt="Appibly" width="320">
 
 ### Anything is possible.
 
