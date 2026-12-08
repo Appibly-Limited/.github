@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/brand/appibly/logos/appibly-navy-background-1200.png" alt="Appibly" width="320">
+<img src="https://raw.githubusercontent.com/Appibly-Limited/.github/main/assets/brand/appibly/social/appibly-github-social-1280.png" alt="Appibly — Anything is possible." width="100%">
 
 ### Anything is possible.
 
